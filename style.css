@@ -1,0 +1,128 @@
+  *{
+            margin: 0;
+        }
+        
+       .navbar{
+        
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content:space-around;
+       padding: 15px;
+       }
+       img{
+        width: 100%;
+       }
+       .navbar img{
+        
+        height: 40px;
+        width: 60px;
+
+       }
+      div h1{
+       
+        color: red;
+       
+       } 
+      
+    .nav-list li{
+        list-style: none;
+        color: #ffffff;
+        
+        
+       }
+       .logo{
+        cursor: pointer;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+       }
+       .navbar ul{
+        font-size: 30px;
+        cursor: pointer;
+        gap: 60px;
+        display: flex;
+       }
+       .button1 button{
+        font-size: 18px;
+        border-radius: 7px;
+        cursor: pointer;
+       }
+       .button1 button:hover{
+        color: crimson;
+       }
+       a{
+        text-decoration: none;
+        
+       }
+       .button1{
+       
+        color: red;
+        font-size: 15px;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+       }
+      /* .button1 :hover{
+        background-color: cadetblue;
+       } */
+        
+        .card{
+            /* gap: 10px;
+            display: grid;
+            grid-template-columns:repeat(5,fr);
+            border: 2px solid red;
+            width: 20%; */
+            border-radius: 25px;
+             border: 50px solid rgb(194, 194, 194);
+             padding: 20px;
+        }
+        /* .card img{
+            
+            height: 300px;
+            width: 300px;
+        } */
+        .alcohol-list h1{
+            
+            display: flex;
+            justify-content: center;
+            color: brown;
+            font-size: 100px;
+            font-weight: 100px;
+        }
+        .card_section{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 10px;
+           
+        }
+        .cardtext{
+            display: flex;
+            flex-direction: column;
+           gap: 10px;
+           align-items: center;
+           
+
+        }
+        .cart-bttn{
+            font-size: 25px;
+            padding:  15px;
+            
+            gap: 15px;
+
+        }
+        cart-bttn.cart-bttn-grp{
+            border-color: aqua;
+            gap: 10px;
+            display: flex;
+            color: aqua;
+            border-radius: 5px;
+            padding: 5px;
+            width: 160px;
+            height: 25px;
+            cursor: pointer;
+        }
+        .alcohol_section{
+            background-color: rgb(204, 204, 204);
+        }

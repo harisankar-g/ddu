@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+}
+.container{
+    background-color: antiquewhite;
+
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: black;
+    background-repeat: no-repeat;
+    background-position: hidden;
+    
+}
+.navbar-container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.navbar-container,.logo{
+    width: 40px;
+    height: 40px;
+}
+.logo h3{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: beige;
+}
+.logo img{
+    
+     width: 40px;
+    height: 40px;
+    border-radius: 25px;
+}
+li:hover{
+    background-color: rgb(84, 139, 91);
+    width: 100%;
+}
+.bttns{
+    justify-content: space-around;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+}
+.bttns.login{
+    background-color: blanchedalmond;
+    color: aliceblue;
+    display: flex;
+}

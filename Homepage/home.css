@@ -1,0 +1,8 @@
+.div,ul{
+    border-color: blue;
+    text-align: justify;
+    text-decoration: none;
+    font-size: 25px;
+    font-style: normal;
+    display: flex;
+}

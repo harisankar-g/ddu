@@ -1,0 +1,44 @@
+*/img{
+        background-attachment: fixed;
+    }
+.navbar{
+
+    background-color:grey;
+    width: 100%;
+    height:60px;
+
+
+}
+.logo{
+    display: flex;
+    padding: 2px;
+
+}
+img{
+    padding: 5px;
+    display: flex;
+    width: 70px;
+    height: 50px;
+}
+.about-list ul{
+   
+    display:flex;
+    padding: 5px;
+    gap: 30px;
+    color:black;
+}
+nav ul{
+    
+    display: flex;
+    gap: 20px;
+    font-size: 40px;
+    color: indianred;
+}
+ul li{
+    list-style: none;
+    
+}
+.nav-list{
+    display:flex ;
+    text-align: end;
+}

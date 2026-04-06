@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.container{
+    padding: 2px;
+    background-color: aliceblue;
+}
+.nav-container{
+    display: flex;
+    background-color: black;
+    padding: 20px;
+}
+.logo img{
+    height: 40px;
+    width: 40px;
+    justify-content:center;
+}
+.company-name{
+    color: aliceblue;
+    display: flex;
+
+}
+nav .nav-container{
+    display: flex;
+
+}
+ul{
+    display: flex;
+    gap: 50px;
+    justify-content: space-around;
+}
+li{
+    display: flex;
+    
+    font-size: 30px;
+    color: antiquewhite;
+    list-style: none;
+}
